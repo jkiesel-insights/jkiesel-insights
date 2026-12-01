@@ -23,4 +23,4 @@ How housing, rent, tuition, and everyday costs changed relative to U.S. househol
 
 ## 📫 Contact
 
-jkieselinsights@proton.me · [LinkedIn](PASTE LINKEDIN URL)
+jkieselinsights@proton.me 
