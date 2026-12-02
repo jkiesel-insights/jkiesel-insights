@@ -1,8 +1,8 @@
 # Hello There, I'm Jessica 👋
 
-I'm a data analyst with a Master's in Data Analytics, coming to the field after years teaching high school English and ESL in New York City and Seoul. Teaching taught me how to find the story in messy data and explain it clearly to people who don't live in spreadsheets. I'm looking for work that uses data to answer questions that matter and can affect positive change, in health access, economic fairness, and public-interest research.
+I'm a data analyst with a Master's in Data Analytics, coming to the field after years teaching high school English and ESL in New York City and Seoul, South Korea. Instructing high school students taught me how to find the story in messy data and explain it clearly to people who don't live in spreadsheets. I'm looking for work that uses data to answer questions that matter and can affect positive change toward public-interest research or economic, political and social equity.
 
-**Tools:** SQL (PostgreSQL) · R · Tableau · Python · Excel(in progress)  
+**Tools:** SQL (PostgreSQL) · R · Tableau · Python   
 **Focus areas:** Healthcare access · Household economics · Public-interest research  
 **Languages:** English · Conversational Spanish
 
@@ -16,7 +16,7 @@ An analysis of cancer clinical trials from the ClinicalTrials.gov (AACT) databas
 **[Insurance Coverage Gap](https://github.com/jkiesel-insights/insurance_coverage_gap)** · R  
 An analysis of CDC BRFSS survey data examining how income, employment, and education relate to the type of health insurance Americans rely on.
 
-**[U.S. Affordability](https://public.tableau.com/app/profile/jessica.kiesel/viz/U_S_Affordability/U_S_Affordability)** · Tableau  
+**[U.S. Affordability](**[U.S. Affordability](https://public.tableau.com/app/profile/jessica.kiesel/viz/U_S_Affordability/U_S_Affordability)** · Python · Tableau)**
 How housing, rent, tuition, and everyday costs changed relative to U.S. household income, 1990–2025.
 
 ---
