@@ -1,6 +1,6 @@
 # Hello There, I'm Jessica 👋
 
-I'm a data analyst with a Master's in Data Analytics, coming to the field after years teaching high school English and ESL in New York City and Seoul, South Korea. Instructing high school students taught me how to find the story in messy data and explain it clearly to people who don't live in spreadsheets. I'm looking for work that uses data to answer questions that matter and can affect positive change toward public-interest research or economic, political and social equity.
+I'm a data analyst with a Master's in Data Analytics, coming to the field after years teaching high school English and ESL in New York City and Seoul, South Korea. Instructing high school students taught me how to find the story in messy data and explain it clearly to people who don't live in spreadsheets. I'm interested work that uses data to answer questions that matter and can affect positive change toward public-interest research or work that aims to create more economic, political or social equity. I'm open to a variety of roles.
 
 **Tools:** SQL (PostgreSQL) · R · Tableau · Python   
 **Focus areas:** Healthcare access · Household economics · Public-interest research  
