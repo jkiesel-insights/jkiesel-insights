@@ -13,7 +13,7 @@ I'm a data analyst with a Master's in Data Analytics, coming to the field after 
 **[Cancer Clinical Trials Analysis](https://github.com/jkiesel-insights/trials-cases-costs)** · SQL  
 An analysis of cancer clinical trials from the ClinicalTrials.gov (AACT) database, covering trial phases, sponsors, results reporting, and trial access by state compared with cancer incidence.
 
-**[Insurance Coverage Gap](https://github.com/jkiesel-insights/insurance_coverage_gap)** · R  
+**[Insurance Coverage Gap](https://jkiesel-insights.github.io/insurance_coverage_gap/analysis.html)** · R  
 An analysis of CDC BRFSS survey data examining how income, employment, and education relate to the type of health insurance Americans rely on.
 
 **[U.S. Affordability](**[U.S. Affordability](https://public.tableau.com/app/profile/jessica.kiesel/viz/U_S_Affordability/U_S_Affordability)** · Python · Tableau)**
